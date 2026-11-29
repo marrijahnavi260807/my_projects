@@ -1,0 +1,256 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Overview Dashboard</title>
+
+    <style>
+
+        /* Basic Styling */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101D38;
+            padding: 4px;
+        }
+
+        .dashboard {
+            max-width: 780px;
+            margin: auto;
+        }
+
+        /* Heading Section */
+
+        .header {
+            background: linear-gradient(120deg, #C2185B, #F06292);
+            color: white;
+            padding: 19px 16px;
+            border-radius: 11px;
+            margin-bottom: 12px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            box-shadow: 0 5px 15px rgba(240, 98, 146, 0.25);
+        }
+
+        .header h1 {
+            font-size: 23px;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 12px;
+            color: #FFEAF1;
+        }
+
+        /* Academic Year Badge */
+
+        .year {
+            background: #FFE1EC;
+            color: #9C174B;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        /* KPI Cards Layout */
+
+        .kpi-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 11px;
+        }
+
+        /* Individual KPI Card */
+
+        .kpi-card {
+            background: #FFFFFF;
+            padding: 15px;
+            border-radius: 11px;
+            border: 1px solid #DCE3EF;
+            border-top: 4px solid #F06292;
+
+            box-shadow: 0 5px 14px rgba(0, 0, 0, 0.20);
+
+            transition: 0.3s;
+        }
+
+        /* Hover Effect */
+
+        .kpi-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+        }
+
+        /* Card Heading and Badge */
+
+        .card-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .card-heading h2 {
+            font-size: 15px;
+            color: #243B55;
+        }
+
+        /* Status Badges */
+
+        .badge {
+            background: #DCEBFA;
+            color: #24558A;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        /* KPI Numbers */
+
+        .number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #24558A;
+            margin-bottom: 4px;
+        }
+
+        /* Description */
+
+        .description {
+            font-size: 12px;
+            color: #687080;
+        }
+
+        /* Mobile Responsive Design */
+
+        @media (max-width: 500px) {
+
+            .kpi-container {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 20px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Main Heading -->
+
+        <div class="header">
+
+            <div>
+                <h1>Student Overview</h1>
+                <p>Skill development dashboard</p>
+            </div>
+
+            <span class="year">AY 2026-27</span>
+
+        </div>
+
+
+        <!-- KPI Cards Section -->
+
+        <div class="kpi-container">
+
+
+            <!-- Card 1: Total Students -->
+
+            <div class="kpi-card">
+
+                <div class="card-heading">
+                    <h2>Total Students</h2>
+                    <span class="badge">Active</span>
+                </div>
+
+                <div class="number">1,250</div>
+
+                <p class="description">
+                    All departments
+                </p>
+
+            </div>
+
+
+            <!-- Card 2: Attendance -->
+
+            <div class="kpi-card">
+
+                <div class="card-heading">
+                    <h2>Attendance</h2>
+                    <span class="badge">Today</span>
+                </div>
+
+                <div class="number">92%</div>
+
+                <p class="description">
+                    Present today
+                </p>
+
+            </div>
+
+
+            <!-- Card 3: Certifications -->
+
+            <div class="kpi-card">
+
+                <div class="card-heading">
+                    <h2>Certifications</h2>
+                    <span class="badge">Verified</span>
+                </div>
+
+                <div class="number">860</div>
+
+                <p class="description">
+                    Completed
+                </p>
+
+            </div>
+
+
+            <!-- Card 4: Placements -->
+
+            <div class="kpi-card">
+
+                <div class="card-heading">
+                    <h2>Placements</h2>
+                    <span class="badge">Placed</span>
+                </div>
+
+                <div class="number">320</div>
+
+                <p class="description">
+                    Students placed
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</body>
+</html>

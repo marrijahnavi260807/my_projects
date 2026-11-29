@@ -1,0 +1,111 @@
+ style.css
+ *{
+    box-sizing:  border-box;
+    margin: 0;
+    padding: 0;
+ }
+ html{
+    scroll-behavior: smooth;
+ }
+ body{
+    background: #08111f;
+    color:#edf4ff;
+    font-family: Arial,sans-serif;
+    min-height: 100vh;
+ }
+ button{
+    background:  #287ee8;
+    border: 0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+ }
+button:hover{
+    background: #1765c3;
+}.topbar{
+    min-height: 82px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 4%;
+    background:#111f34 ;
+    border-bottom: 1px solid #2a3d59;
+}
+/* DASHBOARD BACKGROUND */
+
+.dashboard {
+    min-height: 100vh;
+    padding: 18px 2%;
+    background: radial-gradient(circle, #1765c3, #08111f);
+}
+
+/* KPI CARDS CONTAINER */
+
+.kpi-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 12px;
+    width: 100%;
+}
+
+/* INDIVIDUAL KPI CARD */
+
+.kpi-card {
+    flex: 1;
+    min-width: 0;
+    padding: 18px;
+    background: #111f34;
+    border: 1px solid #2a3d59;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* CARD HEADING */
+
+.kpi-card h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #edf4ff;
+}
+
+/* CARD NUMBER */
+
+.kpi-card h2 {
+    font-size: 27px;
+    color: #287ee8;
+    margin-bottom: 8px;
+}
+
+/* CARD DESCRIPTION */
+
+.kpi-card p {
+    font-size: 12px;
+    color: #edf4ff;
+}
+
+/* CARD HOVER EFFECT */
+
+.kpi-card:hover {
+    border-color: #287ee8;
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+/* SMALL SCREEN RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .kpi-container {
+        flex-wrap: wrap;
+    }
+
+    .kpi-card {
+        flex: 1 1 45%;
+    }
+
+}
